@@ -37,7 +37,6 @@ StudyPilot was designed to be easy to use with a simple menu.
 
 - `data/information.csv`: Stores assignment information, including each assignment's name, subject, due date, and completion status. This allows the information to remain saved between program sessions.
 
-- `requirements.txt`: Lists external dependencies required by the project. It is currently empty because the project uses Python's built-in modules and does not require any external packages to run.
 
 ## How to Run
 
