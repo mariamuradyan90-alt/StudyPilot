@@ -1,6 +1,6 @@
 # StudyPilot
 
-#### Video Demo:  <https://youtu.be/q1dKj8xlaK4?si=ZDKibeDfdcm43t4A>
+#### Video Demo:  <https://youtu.be/vs0zg7goDpw?si=HzbeRGHnM2v9Gr6->
 
 
 ## Description
